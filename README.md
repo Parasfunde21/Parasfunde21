@@ -44,24 +44,19 @@ looking_for: [AI Engineer, SDE]
 - **Built with:** TypeScript, React, Express, MongoDB, Redis, BullMQ, Docker, Prometheus, Grafana.
 </details>
 
-<a href="https://github.com/Parasfunde21/staynest-booking-app"><img src="assets/staynest.svg" width="100%" alt="StayNest"/></a>
-
 <img src="assets/h3.svg" width="100%" alt="Stack"/>
 
 | Area | Tools |
 |---|---|
-| Languages | <img src="https://skillicons.dev/icons?i=python,ts,js,html,css" alt="Python, TypeScript, JavaScript, HTML, CSS"/> |
-| Frontend | <img src="https://skillicons.dev/icons?i=react,vite" alt="React, Vite"/> |
-| Backend & data | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mongodb,redis,sqlite" alt="FastAPI, Node.js, Express, MongoDB, Redis, SQLite"/> |
-| AI / ML | <img src="https://skillicons.dev/icons?i=sklearn,pytorch" alt="scikit-learn, PyTorch"/> ChromaDB · Sentence Transformers · Ollama |
-| DevOps | <img src="https://skillicons.dev/icons?i=docker,githubactions,prometheus,grafana,git" alt="Docker, GitHub Actions, Prometheus, Grafana, Git"/> |
+| Languages | <img src="assets/icons/python.svg" width="72" alt="Python"/> <img src="assets/icons/typescript.svg" width="72" alt="TypeScript"/> <img src="assets/icons/javascript.svg" width="72" alt="JavaScript"/> <img src="assets/icons/html5.svg" width="72" alt="HTML"/> <img src="assets/icons/css.svg" width="72" alt="CSS"/> |
+| Frontend | <img src="assets/icons/react.svg" width="72" alt="React"/> <img src="assets/icons/vite.svg" width="72" alt="Vite"/> |
+| Backend & data | <img src="assets/icons/fastapi.svg" width="72" alt="FastAPI"/> <img src="assets/icons/nodedotjs.svg" width="72" alt="Node.js"/> <img src="assets/icons/express.svg" width="72" alt="Express"/> <img src="assets/icons/mongodb.svg" width="72" alt="MongoDB"/> <img src="assets/icons/redis.svg" width="72" alt="Redis"/> <img src="assets/icons/sqlite.svg" width="72" alt="SQLite"/> |
+| AI / ML | <img src="assets/icons/scikitlearn.svg" width="72" alt="scikit-learn"/> <img src="assets/icons/pytorch.svg" width="72" alt="PyTorch"/> <img src="assets/icons/chromadb.svg" width="72" alt="ChromaDB"/> <img src="assets/icons/huggingface.svg" width="72" alt="SentenceTF"/> <img src="assets/icons/ollama.svg" width="72" alt="Ollama"/> |
+| DevOps | <img src="assets/icons/docker.svg" width="72" alt="Docker"/> <img src="assets/icons/githubactions.svg" width="72" alt="Actions"/> <img src="assets/icons/prometheus.svg" width="72" alt="Prometheus"/> <img src="assets/icons/grafana.svg" width="72" alt="Grafana"/> <img src="assets/icons/git.svg" width="72" alt="Git"/> |
 
 <img src="assets/h4.svg" width="100%" alt="Activity"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Parasfunde21/Parasfunde21/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Parasfunde21/Parasfunde21/output/snake.svg" alt="contribution snake" width="100%"/>
-</picture>
+<img src="assets/graveyard.svg" width="100%" alt="A ghost drifting around graves"/>
 
 <img src="assets/h5.svg" width="100%" alt="Connect"/>
 
