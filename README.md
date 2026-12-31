@@ -16,7 +16,6 @@ Final-year B.Tech Computer Science student at **G H Raisoni College of Engineeri
 
 ```yaml
 name: Paras Funde
-currently: leading a 4-person team on Adaptive Hybrid RAG
 interests: [retrieval, RAG, backend reliability, full-stack]
 research: paper accepted at ICAAIC 2027
 looking_for: [AI Engineer, SDE]
