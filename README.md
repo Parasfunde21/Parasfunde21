@@ -48,15 +48,15 @@ looking_for: [AI Engineer, SDE]
 
 | Area | Tools |
 |---|---|
-| Languages | <img src="assets/icons/python.svg" width="72" alt="Python"/> <img src="assets/icons/typescript.svg" width="72" alt="TypeScript"/> <img src="assets/icons/javascript.svg" width="72" alt="JavaScript"/> <img src="assets/icons/html5.svg" width="72" alt="HTML"/> <img src="assets/icons/css.svg" width="72" alt="CSS"/> |
-| Frontend | <img src="assets/icons/react.svg" width="72" alt="React"/> <img src="assets/icons/vite.svg" width="72" alt="Vite"/> |
-| Backend & data | <img src="assets/icons/fastapi.svg" width="72" alt="FastAPI"/> <img src="assets/icons/nodedotjs.svg" width="72" alt="Node.js"/> <img src="assets/icons/express.svg" width="72" alt="Express"/> <img src="assets/icons/mongodb.svg" width="72" alt="MongoDB"/> <img src="assets/icons/redis.svg" width="72" alt="Redis"/> <img src="assets/icons/sqlite.svg" width="72" alt="SQLite"/> |
-| AI / ML | <img src="assets/icons/scikitlearn.svg" width="72" alt="scikit-learn"/> <img src="assets/icons/pytorch.svg" width="72" alt="PyTorch"/> <img src="assets/icons/chromadb.svg" width="72" alt="ChromaDB"/> <img src="assets/icons/huggingface.svg" width="72" alt="SentenceTF"/> <img src="assets/icons/ollama.svg" width="72" alt="Ollama"/> |
-| DevOps | <img src="assets/icons/docker.svg" width="72" alt="Docker"/> <img src="assets/icons/githubactions.svg" width="72" alt="Actions"/> <img src="assets/icons/prometheus.svg" width="72" alt="Prometheus"/> <img src="assets/icons/grafana.svg" width="72" alt="Grafana"/> <img src="assets/icons/git.svg" width="72" alt="Git"/> |
+| Languages | <img src="assets/logos/python.svg" width="56" alt="Python" title="Python"/> <img src="assets/logos/typescript.svg" width="56" alt="TypeScript" title="TypeScript"/> <img src="assets/logos/javascript.svg" width="56" alt="JavaScript" title="JavaScript"/> <img src="assets/logos/html5.svg" width="56" alt="HTML" title="HTML"/> <img src="assets/logos/css.svg" width="56" alt="CSS" title="CSS"/> |
+| Frontend | <img src="assets/logos/react.svg" width="56" alt="React" title="React"/> <img src="assets/logos/vite.svg" width="56" alt="Vite" title="Vite"/> |
+| Backend & data | <img src="assets/logos/fastapi.svg" width="56" alt="FastAPI" title="FastAPI"/> <img src="assets/logos/nodedotjs.svg" width="56" alt="Node.js" title="Node.js"/> <img src="assets/logos/express.svg" width="56" alt="Express" title="Express"/> <img src="assets/logos/mongodb.svg" width="56" alt="MongoDB" title="MongoDB"/> <img src="assets/logos/redis.svg" width="56" alt="Redis" title="Redis"/> <img src="assets/logos/sqlite.svg" width="56" alt="SQLite" title="SQLite"/> |
+| AI / ML | <img src="assets/logos/scikitlearn.svg" width="56" alt="scikit-learn" title="scikit-learn"/> <img src="assets/logos/pytorch.svg" width="56" alt="PyTorch" title="PyTorch"/> <img src="assets/logos/chromadb.svg" width="56" alt="ChromaDB" title="ChromaDB"/> <img src="assets/logos/huggingface.svg" width="56" alt="SentenceTF" title="SentenceTF"/> <img src="assets/logos/ollama.svg" width="56" alt="Ollama" title="Ollama"/> |
+| DevOps | <img src="assets/logos/docker.svg" width="56" alt="Docker" title="Docker"/> <img src="assets/logos/githubactions.svg" width="56" alt="Actions" title="Actions"/> <img src="assets/logos/prometheus.svg" width="56" alt="Prometheus" title="Prometheus"/> <img src="assets/logos/grafana.svg" width="56" alt="Grafana" title="Grafana"/> <img src="assets/logos/git.svg" width="56" alt="Git" title="Git"/> |
 
 <img src="assets/h4.svg" width="100%" alt="Activity"/>
 
-<img src="assets/graveyard.svg" width="100%" alt="A ghost drifting around graves"/>
+<img src="assets/heatmap.svg" width="100%" alt="A ghost floating over my GitHub contribution heatmap"/>
 
 <img src="assets/h5.svg" width="100%" alt="Connect"/>
 
